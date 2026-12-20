@@ -8,8 +8,8 @@ export default function HomePage() {
     <>
       <SEO 
         title="Home" 
-        description="A polished retro-styled utility hub for indie tools. Discover minimalist digital tools for modern productivity."
-        keywords="utility hub, indie tools, retro software, productivity tools, minimalist tech"
+        description="Explore everyday utilities and creative experiments built by Vilas K R."
+        keywords="utility hub, indie tools, creative apps, productivity tools, minimalist tech"
       />
       <Hero />
       <AppGrid />
