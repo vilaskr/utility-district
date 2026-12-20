@@ -20,6 +20,11 @@
     scroll-behavior: smooth;
   }
 
+  /* Keep the directory visible below the floating navigation when scrolled into view. */
+  #apps {
+    scroll-margin-top: 120px;
+  }
+
   body {
     @apply bg-retro-beige text-retro-black font-sans selection:bg-retro-black selection:text-retro-beige;
     cursor: none;
