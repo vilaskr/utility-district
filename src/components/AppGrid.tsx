@@ -1,7 +1,7 @@
-import { Archive, ArrowUpRight, Banknote, BookOpen, Crop, Divide, Globe, Layers3, Orbit, Palette, Plane, QrCode, Radio, Shield, ShieldCheck } from 'lucide-react';
+import { Archive, ArrowUpRight, Banknote, BookOpen, Crop, Divide, Globe, Layers3, Mail, Orbit, Palette, Plane, QrCode, Radio, Shield, ShieldCheck } from 'lucide-react';
 import { APPS, type AppUtility } from '../constants';
 
-const icons = { Archive, Banknote, BookOpen, Crop, Divide, Globe, Orbit, Palette, Plane, QrCode, Radio, Shield, ShieldCheck };
+const icons = { Archive, Banknote, BookOpen, Crop, Divide, Globe, Mail, Orbit, Palette, Plane, QrCode, Radio, Shield, ShieldCheck };
 
 export function ToolCard({ app }: { app: AppUtility }) {
   const Icon = icons[app.icon as keyof typeof icons] ?? Layers3;
