@@ -15,7 +15,7 @@ export const APPS: AppUtility[] = [
     id: 'letterflow',
     name: 'Letterflow',
     tagline: 'Personal emails, made simple.',
-    description: 'Create and send personalised emails from a CSV list, with a preview for each message.',
+    description: 'Create and send personalised emails from a CSV list, with a live message preview.',
     icon: 'Mail',
     category: 'PRODUCTIVITY',
     url: 'https://letter-flow-alpha.vercel.app/',
