@@ -12,6 +12,17 @@ export interface AppUtility {
 
 export const APPS: AppUtility[] = [
   {
+    id: 'letterflow',
+    name: 'Letterflow',
+    tagline: 'Personal emails, made simple.',
+    description: 'Create and send personalised emails from a CSV list, with a preview for each message.',
+    icon: 'Mail',
+    category: 'PRODUCTIVITY',
+    url: 'https://letter-flow-alpha.vercel.app/',
+    color: 'bg-retro-pink',
+    stickers: ['NEW']
+  },
+  {
     id: 'blink-qr',
     name: 'Blink QR',
     tagline: 'Scan. Share. Done.',
